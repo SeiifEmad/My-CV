@@ -1,0 +1,50 @@
+body{
+    background:#eef2f7;
+    font-family:Arial
+}
+
+.cv{
+    width:500px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+}
+
+img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    display:block;
+    margin:20px auto;
+}
+
+h1{
+    text-align:center;
+    color:#1f4e79;
+    margin-bottom:5px;
+}
+
+.job{
+    text-align:center;
+    color:gray;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#1f4e79;
+    border-bottom:2px solid #1f4e79;
+    padding-bottom:5px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:8px 0;
+}
+
+p{
+    line-height:1.6;
+}
